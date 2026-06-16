@@ -1,0 +1,36 @@
+PROJE ÇALIŞTIRMA KOMUTLARI
+
+1. Futbolcu Tespit Videosu Oluşturma
+
+python src/test_model.py
+
+Açıklama:
+Eğitilmiş YOLO modeli, mac1.mp4 videosu üzerinde çalıştırılır.
+Saha içindeki futbolcular tespit edilir ve futbolcuların üzerine kutu çizilir.
+
+Çıktı:
+runs/detect/predict_test_sonuc_refined/output.mp4
+
+
+2. Genel Futbolcu Isı Haritası Oluşturma
+
+python src/generate_heatmap.py
+
+Açıklama:
+Videodaki tüm futbolcuların ayak noktaları alınır.
+Bu noktalar kullanılarak tüm oyunculara ait genel ısı haritası oluşturulur.
+
+Çıktı:
+runs/detect/heatmap/heatmap_output.png
+
+
+3. Seçilen Oyuncu Isı Haritası Oluşturma
+
+python src/idgenerate_heatmap.py
+
+Açıklama:
+Program çalıştırıldığında kullanıcıdan bir futbolcu seçmesi istenir.
+Fareyle seçilen futbolcunun hareketleri takip edilir ve sadece o oyuncuya ait ısı haritası oluşturulur.
+
+Çıktı:
+runs/detect/heatmap/id_heatmap_output.png
